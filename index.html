@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>「今年こそ変わろう」と思うたび、「どうせ変われないかも」と思っていませんか？｜新年フロント勉強会</title>
+<meta name="description" content="「今年こそ変わろう」の裏側で、「どうせ、また変われないかも」と思っていませんか。変われないのではなく、変えようとしてきた場所が違っていただけかもしれません。90分・オンライン・無料、各回5名限定。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="「今年こそ変わろう」と思うたび、「どうせ変われないかも」と思っていませんか？｜新年フロント勉強会">
+<meta property="og:description" content="「今年こそ変わろう」の裏側で、「どうせ、また変われないかも」と思っていませんか。変われないのではなく、変えようとしてきた場所が違っていただけかもしれません。90分・オンライン・無料、各回5名限定。">
+<meta property="og:image" content="hero.webp">
+<style>
+  /* 配色：クリーム・淡いピンク・グリーン・ゴールド（差し色）。変えるときはここだけ */
+  :root{
+    --bg:#fdf8f3;        /* 全体の背景（クリーム） */
+    --bg2:#ffffff;
+    --pink:#fbe6e6;      /* 淡いピンク */
+    --pink-line:#efb8bc;
+    --green:#4d6b3f;     /* グリーン（見出し・濃いめ） */
+    --green-soft:#e8efe0;
+    --gold:#b8913a;      /* ゴールド（差し色） */
+    --wine:#7a1f35;      /* 強調の文字 */
+    --btn:#5b7a4a;       /* ボタン */
+    --btn-shadow:#3c5530;
+    --text:#2f2522;
+    --sub:#4d4039;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Hiragino Mincho ProN","Yu Mincho","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,serif;
+    font-size:18px;line-height:2;color:var(--text);background:var(--bg);
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px}
+  section{padding:56px 0}
+  section.alt{background:var(--bg2)}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  h2{font-size:26px;line-height:1.6;font-weight:700;margin-bottom:28px;text-align:center;color:var(--green)}
+  h2::after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin:14px auto 0;border-radius:2px}
+  p{margin-bottom:1.2em}
+  .hero img{display:block;width:100%;height:auto}
+  .hero-body{padding:32px 0 48px;text-align:center}
+  .hero-body .sub{font-size:21px;font-weight:700;line-height:1.9;color:var(--wine);margin-bottom:12px}
+  .hero-body .soft{font-size:19px;margin-bottom:24px}
+  .info{background:#fff;border:2px solid var(--gold);border-radius:14px;padding:18px 16px;margin:0 0 28px;text-align:left}
+  .info strong{display:block;font-size:20px;margin-bottom:6px;color:var(--green)}
+  .btn{
+    display:block;max-width:420px;margin:24px auto 0;padding:20px 16px;min-height:64px;
+    background:var(--btn);color:#fff;text-decoration:none;text-align:center;
+    font-size:21px;font-weight:700;border-radius:40px;line-height:1.4;
+    box-shadow:0 4px 0 var(--btn-shadow);border:2px solid var(--gold);
+  }
+  .btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--btn-shadow)}
+  ul.check{list-style:none}
+  ul.check li{background:#fff;border-left:6px solid var(--pink-line);padding:14px 16px;margin-bottom:12px;border-radius:6px;line-height:1.8}
+  .closing{margin-top:28px;font-weight:700;font-size:19px;background:var(--pink);padding:20px;border-radius:12px}
+  .tree-box{text-align:center;margin:24px 0}
+  .tree-box img{width:100%;height:auto;border-radius:12px}
+  .tree-parts{list-style:none;margin:20px 0}
+  .tree-parts li{padding:12px 16px;margin-bottom:10px;background:var(--bg);border-radius:8px;line-height:1.8;border-left:4px solid var(--gold)}
+  .tree-parts b{color:var(--green)}
+  .lead{font-size:20px;font-weight:700;text-align:center;color:var(--wine);line-height:1.9}
+  .emph{background:var(--pink);border:2px solid var(--gold);border-radius:14px;padding:22px 18px;margin-top:28px;font-weight:700;font-size:20px;line-height:1.9;text-align:center;color:var(--wine)}
+  .emph p:last-child{margin-bottom:0}
+  h3{font-size:21px;margin:28px 0 12px;color:var(--green)}
+  ol.work,ol.flow{padding-left:1.6em}
+  ol.work li,ol.flow li{margin-bottom:12px}
+  .honest{margin-top:24px;border:2px dashed var(--gold);padding:16px;border-radius:10px;background:#fff}
+  dl.outline{background:var(--bg);border-radius:12px;padding:8px 18px;border:1px solid #eadfce}
+  dl.outline dt{font-weight:700;color:var(--green);margin-top:14px}
+  dl.outline dd{padding-bottom:12px;border-bottom:1px solid #eadfce}
+  dl.outline dd:last-child{border-bottom:none}
+  .flowbox{margin-top:24px;background:var(--green-soft);border-radius:12px;padding:16px 18px 6px}
+  .flowbox h3{margin-top:0}
+  .profile{text-align:center}
+  .photo{width:160px;height:160px;border-radius:50%;background:var(--pink);border:3px solid var(--gold);margin:0 auto 16px;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:16px}
+  .profile .name{font-size:24px;font-weight:700;margin-bottom:0}
+  .profile .role{color:var(--green);font-weight:700}
+  .profile .body{text-align:left;margin-top:16px}
+  .faq dt{font-weight:700;margin-top:20px;font-size:19px}
+  .faq dt::before{content:"Q. ";color:var(--gold)}
+  .faq dd{margin:4px 0 0;padding:12px 16px;background:#fff;border-radius:8px}
+  .faq dd::before{content:"A. ";color:var(--green);font-weight:700}
+  .last{text-align:center;background:var(--pink)}
+  .last p{font-size:20px;font-weight:700}
+  footer{padding:24px 0;text-align:center;font-size:16px;color:var(--sub)}
+</style>
+</head>
+<body>
+
+<!-- TODO: 全ての申込ボタンのhref（"#"）を、UTAGE申込URLに差し替える -->
+
+<!-- 1. ファーストビュー -->
+<header class="hero">
+  <h1 class="sr">「今年こそ変わろう」と思うたび、心のどこかで「どうせ、また変われないかも」と思っていませんか？</h1>
+  <img src="hero.webp" alt="「今年こそ変わろう」と思うたび、「どうせ変われないかもしれない」と思っていませんか？ 本来の私を生かす自己理解ワークショップ">
+  <div class="wrap hero-body">
+    <p class="sub">変われないのではありません。<br>変えようとしてきた場所が、<br>違っていただけかもしれません。</p>
+    <p class="soft">2027年は、自分を責めるところから始めなくて大丈夫です。</p>
+    <div class="info">
+      <strong>新年フロント勉強会（90分・オンライン・無料）</strong>
+      2027年1月14日（木）10:00<br>
+      2027年1月15日（金）20:00<br>
+      2027年1月16日（土）10:00<br>
+      同じ内容を3回開催します。ご都合のよい回をお選びください。各回5名限定です。
+    </div>
+    <a class="btn" href="#">勉強会に申し込む</a>
+  </div>
+</header>
+
+<!-- 2. こんなこと、ありませんか -->
+<section class="alt">
+  <div class="wrap">
+    <h2>こんなこと、ありませんか</h2>
+    <ul class="check">
+      <li>毎年、似たような目標を立てていませんか</li>
+      <li>続かないたびに、「意志が弱い」と自分を責めていませんか</li>
+      <li>性格を直せばうまくいくと思って、頑張ってきませんでしたか</li>
+      <li>「大丈夫です」が口ぐせになっていませんか</li>
+    </ul>
+    <div class="closing">
+      続かないのは、意志が弱いからではありません。<br>
+      意志が弱い人は、毎年決めたりしません。<br>
+      決めていることのほうに、無理があるのかもしれません。
+    </div>
+  </div>
+</section>
+
+<!-- 3. 直したいその性格は、本当に直すものですか -->
+<section>
+  <div class="wrap">
+    <h2>直したいその性格は、<br>本当に直すものですか</h2>
+    <p class="lead">たとえば、種が桜の木なのに、<br>桃の花は咲かせられません。<br>桜は、桜の花を咲かせればいいんです。</p>
+    <p style="margin-top:24px">この勉強会では、あなたを1本の木にたとえて、紙に描いていきます。</p>
+
+    <div class="tree-box">
+      <img src="tree.webp" alt="木のイラスト。下から根っこ、幹、枝、葉、花">
+    </div>
+
+    <ul class="tree-parts">
+      <li><b>根っこ</b>＝生まれ育った環境と、これまでの人生（変えられない）</li>
+      <li><b>幹</b>＝性格そのもの（変えなくていい）</li>
+      <li><b>枝</b>＝新しい挑戦（増やせる）</li>
+      <li><b>葉</b>＝見せ方・伝え方（変えられる）</li>
+      <li><b>花</b>＝あなたの魅力が表れる部分</li>
+    </ul>
+
+    <div class="closing">
+      私たちが変えようとしているのは、たいてい「幹」、つまり性格そのものです。<br>
+      幹を細くしよう、まっすぐにしようとして、何年も力んでいませんか。<br>
+      でも幹は、その木を支えている部分です。変える必要はありません。
+    </div>
+  </div>
+</section>
+
+<!-- 4. この勉強会でやること -->
+<section class="alt">
+  <div class="wrap">
+    <h2>この勉強会でやること<br>（90分の流れ）</h2>
+    <p>この勉強会は、目標を決める会ではありません。<br>「ああ、この自分でいいんだ」と思える部分を見つけるワークです。</p>
+    <dl class="outline">
+      <dt>はじめ</dt>
+      <dd>今日は目標を立てる会ではありません。「変えなくていいもの」を見つける時間です</dd>
+      <dt>木のたとえ</dt>
+      <dd>根っこ・幹・枝・葉・花。変えられるのはどこか</dd>
+      <dt>ワーク</dt>
+      <dd>紙に自分の木を描いて、根っこ・幹・枝・葉・花を書き込みます</dd>
+      <dt>気づきの共有</dt>
+      <dd>参加者どうしで、気づいたことを共有します</dd>
+      <dt>まとめとご案内</dt>
+      <dd>最後にまとめと、ご案内をします</dd>
+    </dl>
+
+    <h3>ワークの中身（3段階）</h3>
+    <ol class="work">
+      <li>「変えたい・直したい」と思ってきたことを3つ書きます</li>
+      <li>自分の木を描き、その3つが根っこ・幹・枝・葉・花のどこに当たるかを置いてみます</li>
+      <li>「人からよく言われること」を3つ書き、幹の場所に並べます</li>
+    </ol>
+
+    <div class="emph">
+      <p>「その幹を変えたら、あなたはあなたでなくなります。それでも変えたいですか？」</p>
+      <p>「2027年、幹ではなく、枝を1本増やすとしたら何ですか？」</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. 参加すると得られること -->
+<section>
+  <div class="wrap">
+    <h2>参加すると得られること</h2>
+    <ul class="check">
+      <li>自分の木（根っこ・幹・枝・葉・花）が1枚に描けている</li>
+      <li>「変えなくていい場所」と「変えていい場所」の区別がつく</li>
+      <li>「直したい自分」と「人から見えている自分」が同じ幹を指していることに気づける</li>
+      <li>2027年を、幹を変える方向ではなく、枝を1本増やす方向で見直せる</li>
+    </ul>
+    <p class="honest">この勉強会で渡すのは、解決方法ではなく「気づき」です。すぐに使えるノウハウや答えだけがほしい方、目標達成の方法そのものを学びたい方には向いていません。</p>
+  </div>
+</section>
+
+<!-- 6. 開催概要 -->
+<section class="alt">
+  <div class="wrap">
+    <h2>開催概要</h2>
+    <dl class="outline">
+      <dt>日時</dt>
+      <dd>2027年1月14日（木）10:00〜11:30<br>2027年1月15日（金）20:00〜21:30<br>2027年1月16日（土）10:00〜11:30<br>（同じ内容を3回開催、1回をお選びください）</dd>
+      <dt>形式</dt>
+      <dd>オンライン（Zoom）</dd>
+      <dt>時間</dt>
+      <dd>90分</dd>
+      <dt>参加費</dt>
+      <dd>無料</dd>
+      <dt>定員</dt>
+      <dd>各回5名限定（少人数で開催します）</dd>
+      <dt>申込締切</dt>
+      <dd>各回とも前日21:00まで<!-- TODO: 【要確認】締切時刻 --></dd>
+      <dt>持ち物</dt>
+      <dd>紙とペン</dd>
+      <dt>参加のお約束</dt>
+      <dd>カメラはできるだけオンでご参加ください（難しい方はオフでも大丈夫です）。アーカイブはありません。少人数で開催するため、申込後のドタキャンはご遠慮ください。</dd>
+    </dl>
+
+    <div class="flowbox">
+      <h3>申込の流れ</h3>
+      <ol class="flow">
+        <li>申込ボタンから、ご希望の回を選んでお申し込みください</li>
+        <li>確認メールをお送りします</li>
+        <li>開催前に、Zoomのリンクをお送りします<!-- TODO: 【要確認】送付方法・時期 --></li>
+      </ol>
+    </div>
+
+    <a class="btn" href="#">勉強会に申し込む</a>
+  </div>
+</section>
+
+<!-- 7. 講師紹介 -->
+<section>
+  <div class="wrap profile">
+    <h2>講師紹介</h2>
+    <!-- TODO: 講師の写真に差し替える（<div class="photo"> を <img> に） -->
+    <div class="photo" aria-label="講師写真（準備中）">写真</div>
+    <p class="name">上野美奈</p>
+    <p class="role">人生再設計プロデューサー</p>
+    <div class="body">
+      <p>31年間の会社員経験を経て、54歳で起業。<br>女性2,000名以上の魅力や強みを言語化し、<br>講師育成100名以上、卒業生200名以上をサポートしてきました。</p>
+      <p>私自身、起業してからも「成功しなきゃ」と背伸びして、空回りした時期があります。<br>緩めて、自分を変えようとするのをやめたとき、初めてお客さまから「お願いします」と言っていただけました。</p>
+      <p>現在は、コーチングとタイムウェーバーを活用し、内側のエネルギー状態や無意識のパターンを分析・最適化。<br>本音・言葉・在り方を一致させ、<br>人生後半を自分らしく再設計する個別セッションを行っています。</p>
+      <p>毎週水曜21:30にLINEオープンチャット「みなと未来研究所」でトークライブをしています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. よくある質問 -->
+<section class="alt">
+  <div class="wrap">
+    <h2>よくある質問</h2>
+    <dl class="faq">
+      <dt>初めてでも参加できますか？</dt>
+      <dd>はい。専門用語は使いません。</dd>
+      <dt>3回とも参加できますか？</dt>
+      <dd>同じ内容ですので、1回をお選びください。</dd>
+      <dt>カメラはオンですか？</dt>
+      <dd>できるだけオンでお願いします。難しい方はオフでも大丈夫です。</dd>
+      <dt>アーカイブはありますか？</dt>
+      <dd>ありません。ワークをする会なので、リアルタイムでご参加ください。</dd>
+      <dt>キャンセルできますか？</dt>
+      <dd>少人数で開催するため、ドタキャンはご遠慮ください。やむを得ない場合は事前にご連絡ください。</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- 9. 最後のひとこと -->
+<section class="last">
+  <div class="wrap">
+    <p>2027年、また「今年こそ変わろう」から始めなくても大丈夫です。</p>
+    <p>変えなくていいものを知ることが、今年のいちばんの近道かもしれません。</p>
+    <a class="btn" href="#">勉強会に申し込む</a>
+  </div>
+</section>
+
+<footer><div class="wrap">上野美奈｜新年フロント勉強会</div></footer>
+
+</body>
+</html>
