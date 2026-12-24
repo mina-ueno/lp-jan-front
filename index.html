@@ -30,6 +30,8 @@
     font-family:"Hiragino Mincho ProN","Yu Mincho","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,serif;
     font-size:18px;line-height:2;color:var(--text);background:var(--bg);
     -webkit-text-size-adjust:100%;
+    word-break:auto-phrase; /* 文節の切れ目で折り返す（1〜2文字だけ次の行に残るのを防ぐ） */
+    line-break:strict;
   }
   .wrap{max-width:680px;margin:0 auto;padding:0 20px}
   section{padding:56px 0}
@@ -38,6 +40,7 @@
   h2{font-size:26px;line-height:1.6;font-weight:700;margin-bottom:28px;text-align:center;color:var(--green)}
   h2::after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin:14px auto 0;border-radius:2px}
   p{margin-bottom:1.2em}
+  p,h2,.lead,.emph p,.closing,.voice p{text-wrap:balance}
   .hero img{display:block;width:100%;height:auto}
   .hero-body{padding:32px 0 48px;text-align:center}
   .hero-body .sub{font-size:21px;font-weight:700;line-height:1.9;color:var(--wine);margin-bottom:12px}
@@ -53,17 +56,17 @@
   .btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--btn-shadow)}
   ul.check{list-style:none}
   ul.check li{background:#fff;border-left:6px solid var(--pink-line);padding:14px 16px;margin-bottom:12px;border-radius:6px;line-height:1.8}
-  .closing{margin-top:28px;font-weight:700;font-size:19px;background:var(--pink);padding:20px;border-radius:12px}
+  .closing{margin-top:28px;font-weight:700;font-size:18px;background:var(--pink);padding:20px;border-radius:12px}
   .tree-box{text-align:center;margin:24px 0}
   .tree-box img{width:100%;height:auto;border-radius:12px}
   .tree-parts{list-style:none;margin:20px 0}
   .tree-parts li{padding:12px 16px;margin-bottom:10px;background:var(--bg);border-radius:8px;line-height:1.8;border-left:4px solid var(--gold)}
   .tree-parts b{color:var(--green)}
-  .voice{background:#fff;border:1px solid #eadfce;border-left:6px solid var(--gold);border-radius:10px;padding:18px 18px 8px;margin-bottom:20px}
+  .voice{background:#fff;border:1px solid #eadfce;border-left:6px solid var(--gold);border-radius:10px;padding:16px 14px 6px;margin-bottom:20px}
   .voice .q{font-size:21px;font-weight:700;color:var(--wine);margin-bottom:6px}
   .voice .a{font-weight:700;color:var(--green);background:var(--green-soft);border-radius:8px;padding:12px 14px;margin-top:4px}
-  .lead{font-size:20px;font-weight:700;text-align:center;color:var(--wine);line-height:1.9}
-  .emph{background:var(--pink);border:2px solid var(--gold);border-radius:14px;padding:22px 18px;margin-top:28px;font-weight:700;font-size:20px;line-height:1.9;text-align:center;color:var(--wine)}
+  .lead{font-size:18px;font-weight:700;text-align:center;color:var(--wine);line-height:1.9}
+  .emph{background:var(--pink);border:2px solid var(--gold);border-radius:14px;padding:20px 12px;margin-top:28px;font-weight:700;font-size:18px;line-height:1.9;text-align:center;color:var(--wine)}
   .emph p:last-child{margin-bottom:0}
   h3{font-size:21px;margin:28px 0 12px;color:var(--green)}
   ol.work,ol.flow{padding-left:1.6em}
@@ -155,7 +158,7 @@
     <div class="voice">
       <p class="q">「大丈夫です」</p>
       <p>そう言いながら、<br>本当の気持ちを飲み込んでいませんか。</p>
-      <p class="a">周りがどう思うかではなく、<br>「私は本当はどうしたい？」という<br>自分の気持ちに目を向けられるようになります。</p>
+      <p class="a">周りがどう思うかではなく、<br>「私は本当はどうしたい？」という自分の気持ちに目を向けられるようになります。</p>
     </div>
 
     <div class="emph">
@@ -169,7 +172,7 @@
   <div class="wrap">
     <h2>直したいその性格は、<br>本当に直すものですか</h2>
     <p class="lead">たとえば、種が桜の木なのに、<br>桃の花は咲かせられません。<br>桜は、桜の花を咲かせればいいんです。</p>
-    <p style="margin-top:24px">このワークショップでは、あなたを1本の木にたとえて、紙に描いていきます。</p>
+    <p style="margin-top:24px">このワークショップでは、<br>あなたを1本の木にたとえて、<br>紙に描いていきます。</p>
 
     <div class="tree-box">
       <img src="tree.webp" alt="木のイラスト。下から根っこ、幹、枝、葉、花">
